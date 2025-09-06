@@ -18,6 +18,9 @@ return new class extends Migration
             $table->timestamps();
         });
 
+        for ($i = 0; $i < 50; $i++) {
+            Tag::create();
+        }
         $tag = Tag::create();
 
         Schema::create('users', function (Blueprint $table) {

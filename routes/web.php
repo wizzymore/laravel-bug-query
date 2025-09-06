@@ -12,4 +12,5 @@ Route::get('/', function () {
     Testing2::query()
         ->with('testing')
         ->first();
+    dump(User::first()->tag);
 });
